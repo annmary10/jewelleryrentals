@@ -1,0 +1,71 @@
+<!doctype html>
+{% load static %}
+<html lang="en">
+  <head>
+  	<title>Table 03</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+	<link href='https://fonts.googleapis.com/css?family=Roboto:400,100,300,700' rel='stylesheet' type='text/css'>
+
+	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+	
+	<link rel="stylesheet" href="{% static 'dapp/css/style.css' %}">
+
+	</head>
+	<body>
+	<section class="ftco-section">
+		<div class="container">
+			<div class="row justify-content-center">
+				<div class="col-md-6 text-center mb-5">
+					<h2 class="heading-section">Table #03</h2>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-md-12">
+					<h4 class="text-center mb-4">Create Your Domain Name</h4>
+					<div class="table-wrap">
+						<table class="table">
+					    <thead class="thead-primary">
+					      <tr>
+					        <th> Ornament Id ID</th>
+					        <th>Ornament Name</th>
+					        <th>Date From</th>
+							<th>Date To</th>
+					        <th>No of Days</th>
+							<th>Rent Per Day</th>
+					        <th>Status</th>
+
+					      </tr>
+					    </thead>
+					    <tbody>
+						{% for j in trec %}
+					      <tr>
+					        <td>{{j.tid}}</td>
+					        <td>{{j.tname}}</td>
+					        <td>{{j.dfrom}}</td>
+							<td>{{j.dto}}</td>
+					        <td>{{j.nofdays}}</td>
+					        <td>{{j.rent}}</td>
+							<td>{{j.status}}</td>
+					      </tr>
+						{% endfor %}
+					      </tbody>
+					  </table>
+						<center>
+							<a href="/up/">BACK</a>
+						</center>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<script src="{% static 'dapp/js/jquery.min.js' %}"></script>
+  <script src="{% static 'dapp/js/popper.js' %}"></script>
+  <script src="{% static 'dapp/js/bootstrap.min.js' %}"></script>
+  <script src="{% static 'dapp/js/main.js' %}"></script>
+
+	</body>
+</html>
+
